@@ -62,21 +62,27 @@ dfn {
 
 .code-box {       /* lets the button sit in the corner */
     background: #013410;
-    padding: 20px; 
-    color: white;
+    padding-top: 8px; 
+    padding-left: 10px;
+    color: rgb(253, 186, 4);
     font-size: 20px;
     border: 1.6px solid rgb(139, 255, 158);
     border-radius: 24px;
     
 }
 
+.cod {
+    padding-left: 19px;
+}
+
 .copy-btn {
     background: none;
     border: 1px solid white;
-    color: white;
-    padding: 4px 12px;
+    color: rgb(3, 246, 137);
+    padding: 8px;
+    margin-left: 1040px;
     border: 0px;
-    border-radius: 6px;
+    border-radius: 20px;
     cursor: pointer;
     width: 150px;
     height: 40px;
