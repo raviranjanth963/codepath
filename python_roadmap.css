@@ -26,6 +26,7 @@ body {
   color: #fff;
   background-image: url("python-background-v2.png");
   background-size:  cover;
+  background-position: center;
   background-repeat: no-repeat;
   background-color: #020b28;
   

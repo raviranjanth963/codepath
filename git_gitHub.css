@@ -22,12 +22,14 @@ body {
   color: #fff;
   margin-left: 200px;
   margin-top: 50px;
+  width: 100%;
 }
 
 .web_logo {
   display: flex;
   margin-top: 18px;
   margin-left: 24px;
+  width: 100px;
 }
 
 .logo {
@@ -58,10 +60,9 @@ dfn {
 
 /*copy for*/
 
-.code-box {
-    position: relative;          /* lets the button sit in the corner */
+.code-box {       /* lets the button sit in the corner */
     background: #013410;
-    padding: 40px 20px 20px 20px; 
+    padding: 20px; 
     color: white;
     font-size: 20px;
     border: 1.6px solid rgb(139, 255, 158);
@@ -70,9 +71,6 @@ dfn {
 }
 
 .copy-btn {
-    position: absolute;
-    top: 10px;
-    left: 15px;
     background: none;
     border: 1px solid white;
     color: white;
@@ -283,6 +281,7 @@ body {
 
 .top {
     display: flex;
+    width: 100%;
 }
 
 .butt {
@@ -308,3 +307,10 @@ body {
 .ghub2:hover { transform: translateY(-3px); filter: brightness(1.12); }
 .ghub2:active { transform: translateY(0) scale(.98); }
 .ghub2:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+
+.hd {
+    position: sticky;
+    top: 5px;
+    background: #080f35;
+    width: 1790px;
+}
